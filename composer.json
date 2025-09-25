@@ -1,6 +1,6 @@
 {
-  "name": "codii/rector-rules",
-  "description": "Codii custom Rector rules (e.g., replace trailing \\n with PHP_EOL).",
+  "name": "ioigoume/rector-rules",
+  "description": "Custom Rector rules (e.g., replace trailing \\n with PHP_EOL).",
   "type": "library",
   "license": "MIT",
   "require": {
@@ -15,8 +15,8 @@
   },
   "authors": [
     {
-      "name": "codii",
-      "homepage": "https://example.com"
+      "name": "ioigoume",
+      "homepage": "https://github.com/ioigoume/rector-rules"
     }
   ]
 }
