@@ -1,0 +1,22 @@
+{
+  "name": "codii/rector-rules",
+  "description": "Codii custom Rector rules (e.g., replace trailing \\n with PHP_EOL).",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "rector/rector": "^2.0",
+    "symplify/rule-doc-generator": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Codii\\RectorRules\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "codii",
+      "homepage": "https://example.com"
+    }
+  ]
+}
